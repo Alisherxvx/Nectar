@@ -3,7 +3,7 @@ import { View, Text, Image, StyleSheet } from 'react-native';
 
 // Нағыз фото болса — фотоны, болмаса (немесе жүктелмесе) әдемі эмодзи-плиткасын көрсетеді.
 // item: { image, emoji, bg }  — тауар немесе санат объектісі
-export default function ProductImage({ item, style, rounded = 0, emojiSize = 52, resizeMode = 'cover' }) {
+export default function ProductImage({ item, style, rounded = 0, emojiSize = 52, resizeMode = 'contain' }) {
   const [failed, setFailed] = useState(false);
   const source = item.image ? (typeof item.image === 'string' ? { uri: item.image } : item.image) : null;
   const showPhoto = source && !failed;

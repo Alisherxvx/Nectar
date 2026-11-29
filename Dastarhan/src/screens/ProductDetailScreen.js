@@ -40,7 +40,7 @@ export default function ProductDetailScreen({ route, navigation }) {
     <View style={{ flex: 1, backgroundColor: colors.white }}>
       <ScrollView contentContainerStyle={{ paddingBottom: 130 }} showsVerticalScrollIndicator={false}>
         <View style={styles.hero}>
-          <ProductImage item={product} style={StyleSheet.absoluteFill} emojiSize={150} resizeMode="cover" />
+          <ProductImage item={product} style={StyleSheet.absoluteFill} emojiSize={150} resizeMode="contain" />
           <View style={[styles.topBar, { top: insets.top + 8 }]}>
             <Pressable onPress={() => navigation.goBack()} style={styles.round} hitSlop={8}>
               <Ionicons name="chevron-back" size={22} color={colors.dark} />

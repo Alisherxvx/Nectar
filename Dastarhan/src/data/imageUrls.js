@@ -1,7 +1,6 @@
-// Фотоны интернет-сілтеме (URL) арқылы қосу. Мысал:
-//   banana: 'https://sizdin-sayt.kz/images/banana.jpg',
-// Сілтеме тұрақты және тікелей сурет файлына апаруы керек (.jpg/.png/.webp).
-// Жергілікті файл (assets/products/<id>.jpg) болса, ол басымдыққа ие.
 export default {
-  // banana: 'https://...',
+  apple: 'https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp',
+  beef: 'https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp',
+  chicken: 'https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp',
+  'sunflower-oil': 'https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp',
 };
